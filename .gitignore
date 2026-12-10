@@ -1,0 +1,32 @@
+
+data/
+*.csv
+*.zip
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+libs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Модели и артефакты (большие файлы)
+*.pkl
+*.joblib
+*.h5
+*.pt
+models/
+
+# Локальные заметки
+*.local.md

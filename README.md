@@ -22,8 +22,8 @@ Python, pandas, scikit-learn, imblearn, LightGBM/CatBoost
 
 | # | Подход | Валидация | Precision | Recall | F1 | PR-AUC | Комментарий |
 |---|---|---|---|---|---|---|---|
-| 0 | Baseline «всегда не-фрод» | stratified split 80/20 | 0.83 | 0.64 | 0.72 | 0.74 | демонстрация accuracy-ловушки |
-| 1 | Логистическая регрессия | KFold | | | | | |
+| 0 | Baseline «всегда не-фрод» |  | n/a | 0 | 0 | 0.0017 | демонстрация accuracy-ловушки |
+| 1 | Логистическая регрессия | stratified split 80/20 | 0.83 | 0.64 | 0.72 | 0.74 | |
 | 2 | + class weights | KFold | | | | | |
 | 3 | + undersampling | KFold | | | | | |
 | 4 | + SMOTE | KFold | | | | | |

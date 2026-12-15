@@ -26,8 +26,9 @@ Python, pandas, scikit-learn, imblearn, LightGBM/CatBoost
 | M2 | Логистическая регрессия | stratified split 80/20 | 0.83 | 0.64 | 0.72 | 0.74 | |
 | M3 | + class weights | stratified split 80/20 | 0.06 | 0.92 | 0.11 | 0.72 | recall 0.89 @ порог 0.9, 3.1 FP/фрод |
 | M4 | + undersampling | stratified split 80/20 | 0.04 | 0.92 | 0.07 | 0.68 | PR-AUC просел (0.74 → 0.68) - потеря информации |
-| M5 | + SMOTE | KFold | | | | | |
-| M6 | Градиентный бустинг | temporal | | | | | финальный кандидат |
+| M5 | + SMOTE | stratified split 80/20 | 0.16 | 0.90 | 0.27 | 0.73 | Не улучшил логрегрессию |
+| M6 | Градиентный бустинг | stratified split 80/20 | 0.92 | 0.82 | 0.86 | 0.88 | финальный кандидат |
+| M7 | Градиентный бустинг + scale_pos_weight | stratified split 80/20 | 0.81 | 0.77 | 0.79 | 0.61 |  |
 
 ## 📁 Структура
 
@@ -44,7 +45,7 @@ Python, pandas, scikit-learn, imblearn, LightGBM/CatBoost
 ## 🚀 Как воспроизвести
 
 ```bash
-pip install pandas scikit-learn matplotlib imbalanced-learn
+pip install pandas scikit-learn matplotlib imbalanced-learn lightgbm
 # положить creditcard.csv в data/
 # запустить ноутбуки по порядку
 ```

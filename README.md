@@ -1,24 +1,24 @@
-# 🚨 Credit Card Fraud Detection: классификация при экстремальном дисбалансе классов
+# Credit Card Fraud Detection: классификация при экстремальном дисбалансе классов
 
 Обнаружение мошеннических транзакций (0.17% фрода) с честной оценкой качества: баланс precision/recall, осознанный выбор порога классификации под цену ошибок.
 
 ---
 
-## 📌 Задача
+## Задача
 
 Бинарная классификация: транзакция — фрод или нет. Метрика бизнес-успеха — не accuracy, а баланс precision/recall при осознанном выборе порога классификации.
 
-## 📊 Данные
+## Данные
 
 **Credit Card Fraud Detection** (Kaggle, mlg-ulb): 284 807 транзакций, 492 фродовых (0.17%), 28 PCA-признаков + `Time` + `Amount`.
 
 Скачать: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud → положить `creditcard.csv` в папку `data/` (папка в .gitignore - файл слишком большой и не является частью кода).
 
-## 🛠 Стек
+## Стек
 
 Python, pandas, scikit-learn, imblearn, LightGBM/CatBoost
 
-## 🔬 Подходы (заполняется по мере выполнения)
+## Подходы (заполняется по мере выполнения)
 
 | # | Подход | Валидация | Precision | Recall | F1 | PR-AUC | Комментарий |
 |---|---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Python, pandas, scikit-learn, imblearn, LightGBM/CatBoost
 | M6 | Градиентный бустинг | stratified split 80/20 | 0.92 | 0.82 | 0.86 | 0.88 | финальный кандидат |
 | M7 | Градиентный бустинг + scale_pos_weight | stratified split 80/20 | 0.81 | 0.77 | 0.79 | 0.61 |  |
 
-## 📁 Структура
+## Структура
 
 ```
 ├── README.md
@@ -42,7 +42,7 @@ Python, pandas, scikit-learn, imblearn, LightGBM/CatBoost
 └── data/            # не в git (см. выше)
 ```
 
-## 🚀 Как воспроизвести
+## Как воспроизвести
 
 ```bash
 pip install pandas scikit-learn matplotlib imbalanced-learn lightgbm
@@ -50,7 +50,7 @@ pip install pandas scikit-learn matplotlib imbalanced-learn lightgbm
 # запустить ноутбуки по порядку
 ```
 
-## ✅ Выводы
+## Выводы
 
 В рамках проекта пройден путь от Baseline «всегда не-фрод» до честно оцениваемой модели на задаче бинарной классификации фрода при сильном дисбалансе классов (284 807 транзакций, 492 фродовых - 0.17%).
 
